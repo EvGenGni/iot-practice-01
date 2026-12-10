@@ -283,6 +283,31 @@ Raspberry Pi виконує функції локального сервера, 
 - Цілісність — захист даних та команд від несанкціонованої зміни.
 - Доступність — забезпечення працездатності системи та можливості відновлення даних.
 
+## 8. Використані джерела
+
+1. Лекція 1. Вступ до IoT та SMART-технологій. Навчальні матеріали дисципліни.
+
+2. ITU-T Y.4000/Y.2060. Overview of the Internet of Things.
+   https://www.itu.int/ITU-T/recommendations/rec.aspx?rec=Y.2060
+   Дата звернення: 10.12.2026.
+
+3. OASIS. MQTT Version 5.0.
+   https://www.oasis-open.org/standard/mqtt-v5-0-os/
+   Дата звернення: 10.12.2026.
+
+4. Espressif Systems. ESP-NOW Programming Guide.
+   https://docs.espressif.com/projects/esp-idf/en/stable/esp32/api-reference/network/esp_now.html
+   Дата звернення: 10.12.2026.
+
+5. NISTIR 8259 Series. IoT Cybersecurity.
+   https://www.nist.gov/itl/applied-cybersecurity/nist-cybersecurity-iot-program/nistir-8259-series
+   Дата звернення: 10.12.2026.
+
+6. Mermaid Documentation. Flowcharts Syntax.
+   https://mermaid.js.org/syntax/flowchart.html
+   Дата звернення: 10.12.2026.
+
+
 ## 9. Декларація використання штучного інтелекту
 
 ### 9.1. Назва інструменту
